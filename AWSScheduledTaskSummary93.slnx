@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../AmbitiousEmailerCore/AmbitiousEmailerCore/AmbitiousEmailerCore.csproj" />
+  <Project Path="../AWSLibraryCore/AWSLibraryCore/AWSLibraryCore.csproj" />
   <Project Path="AWSScheduledTaskSummary93.csproj" />
 </Solution>
