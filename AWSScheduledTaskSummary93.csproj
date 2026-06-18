@@ -9,12 +9,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\AmbitiousEmailerCore\AmbitiousEmailerCore\AmbitiousEmailerCore.csproj" />
-    <ProjectReference Include="..\AWSLibraryCore\AWSLibraryCore\AWSLibraryCore.csproj" />
+    <Reference Include="AWSLibraryCore">
+      <HintPath>..\AWSLibraryCore\AWSLibraryCore\bin\Release\net10.0\AWSLibraryCore.dll</HintPath>
+    </Reference>
   </ItemGroup>
 
 </Project>

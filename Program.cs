@@ -1,7 +1,5 @@
-﻿using AmbitiousEmailerCore;
-using AWSLibraryCore;
+﻿using AWSLibraryCore;
 using Microsoft.Data.SqlClient;
-using System;
 using System.Data;
 using System.Globalization;
 using System.Text;
@@ -28,7 +26,7 @@ namespace AWSScheduledTaskSummary93
                 // xxxxxxxxxxxxxxxxxxxxxxxxxx
                 if (string.IsNullOrEmpty(cn))
                 {
-                    Utilities.HandleError("Connection String Misc is empty or null", "AWSScheduledTaskSummary93", sendEmail, env, cn, developerEmail);
+                    ErrorLogger.HandleError("Connection String Misc is empty or null", "AWSScheduledTaskSummary93", sendEmail, env, cn, developerEmail);
                     Environment.Exit(-1);
                 }
                 else
@@ -145,7 +143,7 @@ namespace AWSScheduledTaskSummary93
             }
             catch (Exception exception)
             {
-                Utilities.HandleError(exception.Message, "AWSScheduledTaskSummary93", sendEmail, env, cn, developerEmail);
+                ErrorLogger.HandleError(exception.Message, "AWSScheduledTaskSummary93", sendEmail, env, cn, developerEmail);
                 Environment.Exit(-1);
             }
         }

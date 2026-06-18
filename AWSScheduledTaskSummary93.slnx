@@ -1,5 +1,9 @@
 <Solution>
-  <Project Path="../AmbitiousEmailerCore/AmbitiousEmailerCore/AmbitiousEmailerCore.csproj" />
+  <Project Path="../AmbitiousEmailerCore/AmbitiousEmailerCore/AmbitiousEmailerCore.csproj">
+    <BuildDependency Project="../AWSLibraryCore/AWSLibraryCore/AWSLibraryCore.csproj" />
+  </Project>
   <Project Path="../AWSLibraryCore/AWSLibraryCore/AWSLibraryCore.csproj" />
-  <Project Path="AWSScheduledTaskSummary93.csproj" />
+  <Project Path="AWSScheduledTaskSummary93.csproj">
+    <BuildDependency Project="../AWSLibraryCore/AWSLibraryCore/AWSLibraryCore.csproj" />
+  </Project>
 </Solution>
